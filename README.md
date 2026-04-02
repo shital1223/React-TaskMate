@@ -128,4 +128,4 @@ taskmate/
 Software Engineer delivering high-quality applications while staying curious and up-to-date with emerging technologies.
 
 - GitHub: https://github.com/shital1223
-- LinkedIn: [https://www.linkedin.com/in/your-linkedin](https://www.linkedin.com/in/shital-patil-498372102/)
+- LinkedIn: [https://www.linkedin.com/in/Shital-Patil](https://www.linkedin.com/in/shital-patil-498372102/)
